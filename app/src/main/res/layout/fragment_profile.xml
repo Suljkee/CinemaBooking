@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@drawable/beige_gradient"
+    tools:context=".ui.fragments.ProfileFragment">
+
+    <ImageView
+        android:id="@+id/out_btn"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:src="@drawable/out_icon"
+        android:layout_gravity="end"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="10dp"/>
+
+    <ImageView
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:src="@drawable/profile_icon_big"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"/>
+
+    <EditText
+        android:id="@+id/name"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:layout_marginTop="30dp"
+        android:text="Иванов Иван Иванович"
+        android:enabled="false"
+        android:padding="10dp"
+        android:textColor="@android:color/white"
+        android:fontFamily="@font/montserrat_medium"
+        android:background="@drawable/dark_blue_header"/>
+
+    <TextView
+        android:id="@+id/name_change"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Изменить"
+        android:layout_marginTop="5dp"
+        android:layout_marginStart="30dp"
+        android:textColor="@color/light_blue"
+        android:fontFamily="@font/montserrat_semi_bold"/>
+
+    <EditText
+        android:id="@+id/email"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:layout_marginTop="20dp"
+        android:text="litedmitry04@gmail.com"
+        android:enabled="false"
+        android:padding="10dp"
+        android:textColor="@android:color/white"
+        android:background="@drawable/dark_blue_header"/>
+    <TextView
+        android:id="@+id/email_change"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Изменить"
+        android:layout_marginTop="5dp"
+        android:layout_marginStart="30dp"
+        android:textColor="@color/light_blue"
+        android:fontFamily="@font/montserrat_semi_bold"/>
+
+    <EditText
+        android:id="@+id/password"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:layout_marginTop="20dp"
+        android:text="qwerty123"
+        android:enabled="false"
+        android:padding="10dp"
+        android:textColor="@android:color/white"
+        android:background="@drawable/dark_blue_header"/>
+
+    <TextView
+        android:id="@+id/password_change"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Изменить"
+        android:layout_marginTop="5dp"
+        android:layout_marginStart="30dp"
+        android:textColor="@color/light_blue"
+        android:fontFamily="@font/montserrat_semi_bold"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Список ваших билетов"
+        android:textColor="@color/dark_blue"
+        android:fontFamily="@font/montserrat_medium"
+        android:textSize="17sp"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="20dp"/>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rv"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>
